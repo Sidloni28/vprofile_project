@@ -1,0 +1,9 @@
+.vagrant/
+target/
+node_modules/
+.env
+*.log
+.idea/
+.vscode/
+.DS_Store
+
